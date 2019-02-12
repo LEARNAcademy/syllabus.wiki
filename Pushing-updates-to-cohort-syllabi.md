@@ -18,7 +18,7 @@ Given that the changes have been merged into this repository:
 	url = https://github.com/LEARNAcademy/Syllabus.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
 ```
-It should look something like this:
+  - It should look something like this:
 ```
 [remote "origin"]
 	url = https://github.com/learn-academy-2019-alpha/Syllabus.git
