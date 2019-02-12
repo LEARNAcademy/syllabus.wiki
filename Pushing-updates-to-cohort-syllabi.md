@@ -12,8 +12,17 @@ Given that the changes have been merged into this repository:
     - `atom .git/config`
     - `code .git/config`
     - `vim .git/config`
-4) Add this section to the file under the `[remote "origin]` group:
+4) Add this section to the file under the `[remote "origin"]` group:
 ```
+[remote "upstream"]
+	url = https://github.com/LEARNAcademy/Syllabus.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+```
+It should look something like this:
+```
+[remote "origin"]
+	url = https://github.com/learn-academy-2019-alpha/Syllabus.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
 [remote "upstream"]
 	url = https://github.com/LEARNAcademy/Syllabus.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
