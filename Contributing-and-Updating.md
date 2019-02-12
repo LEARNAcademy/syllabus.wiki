@@ -29,4 +29,4 @@ When you're satisfied with your changes and they're ready to be reviewed, make a
 2) Write a short description detailing your changes
 3) Click 'Create pull request'
 
-### Note: Issues like typos don't require review to be merged into the syllabus. Also, if a change is urgent review may be skipped in favor of timely update.
+#### Note: Issues like typos don't require review to be merged into the syllabus. Also, if a change is urgent review may be skipped in favor of timely update.
