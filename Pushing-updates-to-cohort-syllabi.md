@@ -33,5 +33,5 @@ Given that the changes have been merged into this repository:
 
 With the `.git/config` file set up on your local copy:
 
-1) Run `git pull upstream master` to get the up-to-date changes on the main repo
-2) Run `git push origin master` to push the changes to the cohort repo
+1) Run `git pull upstream master` to get the up-to-date changes from the main repo into the local cohort repo
+2) Run `git push origin master` to push the changes to the cohort repo on github
