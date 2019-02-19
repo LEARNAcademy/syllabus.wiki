@@ -1,10 +1,8 @@
 # Updating a cohort's syllabus
 
-Prior to and when a cohort is in session, all updates to a cohort's syllabus should come directly from updates to this main syllabus. This requires some git config setup on your local copy of the cohort's syllabus. Here are the steps.
+Prior to and when a cohort is in session, all updates to a cohort's syllabus should come directly from updates to this main syllabus. This requires some git config setup on your local copy of the syllabus. Here are the steps.
 
 ## Configuring git
-
-Given that the changes have been merged into this repository:
 
 1) Clone the cohort repo onto your machine
 2) `cd` into the repo
@@ -12,19 +10,19 @@ Given that the changes have been merged into this repository:
     - `atom .git/config`
     - `code .git/config`
     - `vim .git/config`
-4) Add this section to the file under the `[remote "origin"]` group:
+4) Add this section to the file under the `[branch "master"]` group:
 ```
-[remote "upstream"]
-	url = https://github.com/LEARNAcademy/Syllabus.git
+[remote "cohort-to-update"]
+	url = https://github.com/cohort-org/Syllabus.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
 ```
   - It should look something like this:
 ```
-[remote "origin"]
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+[remote "2019-a"]
 	url = https://github.com/learn-academy-2019-alpha/Syllabus.git
-	fetch = +refs/heads/*:refs/remotes/origin/*
-[remote "upstream"]
-	url = https://github.com/LEARNAcademy/Syllabus.git
 	fetch = +refs/heads/*:refs/remotes/origin/*
 ```
 5) Save the file
@@ -33,5 +31,5 @@ Given that the changes have been merged into this repository:
 
 With the `.git/config` file set up on your local copy:
 
-1) Run `git pull upstream master` to get the up-to-date changes from the main repo into the local cohort repo
-2) Run `git push origin master` to push the changes to the cohort repo on github
+1) Run `git pull origin master` to get the up-to-date changes from the main repo into the local syllabus repo
+2) Run `git push cohort-to-update` to push the changes to the cohort repo on github
