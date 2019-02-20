@@ -4,7 +4,7 @@ Prior to and when a cohort is in session, all updates to a cohort's syllabus sho
 
 ## Configuring git
 
-1) Clone the cohort repo onto your machine
+1) Clone the Learn Syllabus repo onto your machine
 2) `cd` into the repo
 3) Use the command line to open up `.git/config` in the text editor of your choice:
     - `atom .git/config`
